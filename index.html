@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Password Generator</h1>
+
+    <div class="output-group">
+      <input
+        type="text"
+        id="password-display"
+        readonly
+        aria-label="Generated password"
+        placeholder="Click Generate"
+      />
+      <button type="button" id="copy-btn">Copy</button>
+    </div>
+
+    <div class="control-group">
+      <div class="slider-header">
+        <label for="length-slider">Length</label>
+        <span id="length-value">16</span>
+      </div>
+      <input
+        type="range"
+        id="length-slider"
+        min="8"
+        max="32"
+        value="16"
+      />
+    </div>
+
+    <div class="checkbox-group">
+      <label class="checkbox-item">
+        <input type="checkbox" id="include-uppercase" checked />
+        <span>Uppercase Letters (A-Z)</span>
+      </label>
+      <label class="checkbox-item">
+        <input type="checkbox" id="include-numbers" checked />
+        <span>Numbers (0-9)</span>
+      </label>
+      <label class="checkbox-item">
+        <input type="checkbox" id="include-symbols" checked />
+        <span>Symbols (!@#$%^&amp;*...)</span>
+      </label>
+    </div>
+
+    <button type="button" id="generate-btn" class="primary-btn">Generate</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
